@@ -107,12 +107,7 @@ I'm a final-year Computer Science undergraduate at the **Central University of H
 ### 📊 GitHub Stats
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=meenalag7691&show_icons=true&theme=radical" alt="GitHub Stats" height="165"/>
   <img src="https://streak-stats.demolab.com/?user=meenalag7691&theme=radical" alt="GitHub Streak" height="165"/>
-</p>
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=meenalag7691&layout=compact&theme=radical" alt="Top Languages" />
 </p>
 
 ---
